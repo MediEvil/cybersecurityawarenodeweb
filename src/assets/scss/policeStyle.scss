@@ -1,0 +1,129 @@
+.police{
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  background: url('./demo/images/14.gif') no-repeat;
+}
+.table-style{
+  margin-top: 6%;
+  width: 100%;
+  height: 100%;
+
+}
+.police-btn{
+  color: yellow;
+  background:red;
+  width: 70px;
+}
+.table-wrapper{
+  width: 100%;
+  height: 100%;
+}
+.table-wrapper /deep/ .el-table__body-wrapper::-webkit-scrollbar {
+  width: 10px;
+}
+.table-wrapper /deep/ .el-table__body-wrapper::-webkit-scrollbar-thumb  {
+  background-color:rgba(255, 255, 255, 0.247);
+  border-radius: 8px;
+}
+/deep/ .msg-pagination-container .el-pagination__jump input {
+  background: transparent;
+}
+/deep/ .msg-pagination-container .el-pagination__sizes input {
+  background: transparent;
+}
+/deep/.msg-pagination-container.is-background .el-pager li {
+  /*对页数的样式进行修改*/
+  background-color: transparent;
+  color: #FFF;
+}
+/*/deep/.msg-pagination-container.is-background .el-pager li:not(.disabled).active {*/
+/*!*对当前页数的样式进行修改*!*/
+/*background-color: #00b7ee;*/
+/*color: #FFF;*/
+/*}*/
+/deep/.msg-pagination-container.is-background .btn-next {
+  /*对下一页的按钮样式进行修改*/
+  background-color: transparent;
+  color: #FFF;
+}
+/deep/.msg-pagination-container.is-background .btn-prev {
+  /*对上一页的按钮样式进行修改*/
+  background-color: transparent;
+  color: #FFF;
+}
+/deep/.msg-pagination-container.is-background .el-select-dropdown__wrap el-scrollbar__wrap{
+  background-color: transparent;
+  color: #FFF;
+}
+/deep/.el-picker-panel {
+  background: #ffff00;
+}
+.el-date /deep/ .el-date-editor {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.247);
+}
+.el-date /deep/ .el-date-editor .el-range-input{
+  color: #fff;
+  background: transparent;
+  margin-left: 5px;
+}
+.el-input /deep/ input{
+  color: #fff;
+}
+.table-wrapper /deep/ .el-table--fit{
+  padding: 20px;
+}
+.table-wrapper /deep/  .el-table, .el-table__expanded-cell {
+  background-color: transparent;
+}
+
+.table-wrapper /deep/ .el-table tr {
+  background-color: transparent!important;
+}
+.table-wrapper /deep/ .el-table th {
+  background-color: transparent!important;
+}
+.table-wrapper /deep/  .el-table--enable-row-transition .el-table__body td, .el-table .cell{
+  background-color: transparent;
+}
+.el-input /deep/ .el-input__inner {
+  background-color: rgba(255, 255, 255, 0.247);
+}
+.query-btn{
+  background-color: rgba(255, 255, 255, 0.247);
+  color:#fff
+}
+.vue-treeselect {
+  width: 300px;
+}
+.vue-treeselect /deep/ .vue-treeselect__control {
+  background-color: #ebeef51c;
+}
+
+.vue-treeselect /deep/ .vue-treeselect__menu {
+  background-color: #1e395b;
+}
+
+.vue-treeselect /deep/ .vue-treeselect__single-value {
+  color: #FFFFFF;
+}
+
+/deep/ .vue-treeselect--single .vue-treeselect__option--selected {
+  background: rgba(153, 174, 253, 1) !important;
+  color: #ffffff;
+}
+
+/deep/ .vue-treeselect--single .vue-treeselect__option {
+  //background: transparent;
+  background: #1e395b;
+  color: #ffffff;
+}
+
+/deep/ .vue-treeselect--single .vue-treeselect__option:hover {
+  background: rgba(153, 174, 253, 1);
+}
+/deep/.vue-treeselect--focused:not(.vue-treeselect--open) .vue-treeselect__control {
+  border-color: #17B3A3;
+  //box-shadow: 0 0 0 3px rgba(3, 155, 229, 0.1);
+}

@@ -1,0 +1,509 @@
+#demo {
+  width: 100%;
+  height: 100%;
+  background: url('../demo/images/3840/14-3840.gif') no-repeat;
+}
+
+.logo {
+  width: 13%;
+  position: absolute;
+  top: 1%;
+  left: 1%;
+  z-index: 1200;
+}
+
+.title {
+  width: 100%;
+  height: 5%;
+  position: absolute;
+  text-align: center;
+  font-size: 40px;
+  padding-top: 10px;
+  z-index: 1200;
+  background: url('../demo/images/3840/6-3840.png') no-repeat;
+
+  color: #fafafa;
+  letter-spacing: 0;
+  text-shadow: 0px 1px 0px #999, 0px 2px 0px #888, 0px 3px 0px #777, 0px 4px 0px #666, 0px 5px 0px #555, 0px 6px 0px #444, 0px 7px 0px #333, 0px 8px 7px #001135;
+}
+
+.block {
+  width: 20%;
+  height: 5%;
+  position: absolute;
+  top: 8%;
+  left: 15%;
+  z-index: 1200;
+}
+
+.probe {
+  width: 20%;
+  height: 5%;
+  position: absolute;
+  top: 8%;
+  right: 15%;
+  z-index: 1200;
+}
+
+.el-date /deep/ .el-date-editor {
+  background: rgba(255, 255, 255, 0.1);
+}
+//输入框文字大小
+.el-date /deep/ .el-date-editor .el-range-input {
+  background: transparent;
+  color: #DCDFE6;
+  font-size: 22px;
+}
+
+.probe {
+  // 修改input默认值颜色 兼容其它主流浏览器
+  /deep/ input::-webkit-input-placeholder {
+    color: rgba(255, 255, 255, 0.30);
+  }
+
+  /deep/ input::-moz-input-placeholder {
+    color: rgba(255, 255, 255, 0.30);
+  }
+
+  /deep/ input::-ms-input-placeholder {
+    color: rgba(255, 255, 255, 0.30);
+  }
+
+  // input框
+  /deep/ .el-select,
+  /deep/ .el-input,
+  /deep/ .el-input__inner {
+    background-color: rgba(255, 255, 255, 0.04);
+    color: rgba(255, 255, 255, 0.30);
+    text-align: left;
+    border-radius: 4px;
+    height: 36px;
+    width: 500px;
+  }
+
+  // 鼠标悬浮时 input框颜色
+  /deep/ .el-input__inner:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+  }
+
+  // input框 右侧的箭头
+  /deep/ .el-select .el-input .el-select__caret {
+    color: rgba(255, 255, 255, 0.30);
+  }
+
+  // option选项 上面的箭头
+  /deep/ .el-popper[x-placement^="bottom"] .popper__arrow::after {
+    border-bottom-color: rgba(43, 45, 55, 0.50);
+    z-index: 9999;
+  }
+
+  /deep/ .popper__arrow {
+    border: none;
+  }
+
+  // option选项 最外层
+  /deep/ .el-select-dropdown {
+    border: none !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    z-index: 9999;
+  }
+
+  // option选项 文字样式
+  /deep/ .el-select-dropdown__item {
+    color: rgb(255, 255, 255) !important;
+    z-index: 9999;
+  }
+
+  /deep/ .el-select-dropdown__item.selected span {
+    color: rgba(255, 255, 255, 0.50) !important;
+    z-index: 9999;
+  }
+
+  // 移入option选项 样式调整
+  /deep/ .el-select-dropdown__item.hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.50) !important;
+    z-index: 9999;
+  }
+
+  // 下拉框垂直滚动条宽度
+  /deep/ .el-scrollbar__bar.is-vertical {
+    width: 10px;
+    top: 2px;
+  }
+
+  // 下拉框最大高度
+  /deep/ .el-select-dropdown__wrap {
+    max-height: 200px;
+  }
+
+  //选中后下拉框
+  /deep/ .el-select-dropdown.is-multiple .el-select-dropdown__item.selected {
+    background: none !important;
+  }
+
+}
+
+.more {
+  position: absolute;
+  bottom: 15.2%;
+  right: 4%;
+  z-index: 1300;
+  font-size: 1rem;
+  color: #dcdee2;
+}
+
+.demoLeft {
+  width: 10%;
+  height: 50%;
+  position: absolute;
+  top: 10%;
+  right: 2%;
+  z-index: 1200;
+  padding-top: 1%;
+  cursor: pointer;
+
+  a {
+    width: 220px;
+    height: 80px;
+    line-height: 80px;
+    font-size: 30px;
+    padding-top: 0;
+    display: block;
+  }
+}
+
+.leftContainer-box {
+  width: 6%;
+  height: 60vh;
+  position: absolute;
+  top: 10%;
+  left: 2%;
+  z-index: 1200;
+  cursor: pointer;
+}
+
+.systemIcon {
+  color: white;
+  font-size: 16px;
+  height: 40px;
+  margin-top: 50px;
+}
+
+.rightContainer {
+  width: 100%;
+  height: 100%;
+}
+
+.leftContainer {
+  width: 100%;
+  height: 100%;
+}
+
+.left-checkbox {
+  width: 60%;
+}
+
+.el-checkbox-button .el-checkbox-button--medium {
+  background: red;
+}
+
+.mapBottom {
+  position: absolute;
+  bottom: 2%;
+  width: 100%;
+  height: 15%;
+  background-color: rgba(255, 255, 255, 0.1);
+  z-index: 1200;
+}
+
+.mapBottomOne {
+  position: absolute;
+  bottom: 5%;
+  width: 100%;
+  height: 15%;
+  z-index: 1200;
+}
+
+.mapBottom-box {
+  width: 15.6%;
+  float: left;
+  list-style-type: none;
+}
+
+.mapBottom-title {
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 1px 1px #fff;
+}
+
+.mapBottom-content {
+  text-align: center;
+}
+
+.page-example3 {
+  width: 16.55%;
+  height: 100%;
+  float: left;
+  overflow: hidden;
+  color: white;
+
+  .ul-scoll {
+    li {
+      margin: 5px;
+      padding: 5px;
+    }
+  }
+
+  #IcmpEcharts {
+    width: 100%;
+    //height: 300px;
+  }
+
+  #IcmpEchartsTwo {
+    width: 100%;
+    height: 140px;
+  }
+
+  #FtpEcharts {
+    width: 100%;
+   // height: 200px;
+  }
+
+
+
+  #FtpEchartsTwo {
+    width: 100%;
+    height: 140px;
+  }
+
+  #SmtpEcharts {
+    width: 100%;
+   // height: 300px;
+  }
+
+  #SmtpEchartsTwo {
+    width: 100%;
+    height: 140px;
+  }
+
+  #HttpEcharts {
+    width: 100%;
+  //  height: 300px;
+  }
+
+  #HttpEchartsTwo {
+    width: 100%;
+    height: 140px;
+  }
+
+  #DnsEcharts {
+    width: 100%;
+  //  height: 300px;
+  }
+
+  #DnsEchartsTwo {
+    width: 100%;
+    height: 170px;
+  }
+
+  #WxsjEcharts {
+    width: 100%;
+    //height: 300px;
+  }
+
+  #WxsjEchartsTwo {
+    width: 100%;
+    height: 140px;
+  }
+
+
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  // background-color: #000;
+}
+
+
+.com-chart {
+  width: 50%;
+  height: 100%;
+}
+
+.bottom-title {
+  width: 100%;
+  height: 2%;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
+  //font-size: 1.2rem;
+  color: #dcdee2;
+  background-color: rgba(211, 211, 211, 0.1);
+  z-index: 1200;
+}
+
+.recommendPage .swiper-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: pink;
+}
+
+.recommendPage .swiper-container .swiper-slide {
+  width: 100%;
+  line-height: 200px;
+  background: yellowgreen;
+  color: #000;
+  font-size: 16px;
+  text-align: center;
+}
+
+.time {
+  color: white;
+  position: absolute;
+  right: 5rem;
+  z-index: 1200;
+
+  .time-year {
+    font-size: 2.5rem;
+    //color: #c00;
+    color: #FFFFFF;
+  }
+}
+
+.active {
+  color: white;
+}
+
+.scroll_big {
+  overflow: hidden;
+  font-size: 1rem;
+  background-color: rgba(15, 19, 37, 1);
+  z-index: 9999;
+  display: flex;
+  color: #dcdee2;
+
+  .scroll_big_title {
+    display: block;
+    width: 8.2rem;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    float: left;
+    padding-top: 0.1rem;
+  }
+
+}
+
+.scoll-big {
+  margin: 0.1rem;
+  padding: 2px;
+  display: flex;
+  font-size: 1rem;
+  color: #dcdee2;
+
+  .title-big {
+    display: block;
+    width: 8.2rem;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    float: left;
+    padding-top: 0.1rem;
+  }
+
+}
+
+.scroll_big-two {
+  overflow: hidden;
+  font-size: 1rem;
+  background-color: rgba(15, 19, 37, 1);
+  z-index: 9999;
+  display: flex;
+  color: #dcdee2;
+
+  .scroll_big_title-two {
+    display: block;
+    width: 9rem;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    float: left;
+    padding-top: 0.1rem;
+  }
+
+}
+
+.scoll-big-two {
+  margin: 0.1rem;
+  padding: 2px;
+  display: flex;
+  font-size: 1rem;
+  color: #dcdee2;
+
+  .title-big-two {
+    display: block;
+    width: 9rem;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    float: left;
+    padding-top: 0.1rem;
+  }
+
+}
+
+/deep/ .el-dialog__wrapper {
+  .el-dialog {
+    .el-dialog__body {
+      background-image: url("../../assets/69.gif");
+      padding: 0px;
+    }
+
+    .el-dialog__header {
+      padding: 0px;
+    }
+  }
+}
+
+/deep/ .el-range-editor--medium.el-input__inner{
+  height: 56px;
+  width: 500px;
+}
+
+
+.vue-treeselect /deep/ .vue-treeselect__control {
+  background-color: #ebeef51c;
+}
+
+.vue-treeselect /deep/ .vue-treeselect__menu {
+  background-color: #ebeef51c;
+}
+
+.vue-treeselect /deep/ .vue-treeselect__single-value {
+  color: #FFFFFF;
+}
+
+/deep/ .vue-treeselect--single .vue-treeselect__option--selected {
+  background: rgba(153, 174, 253, 0.43) !important;
+  color: #ffffff;
+}
+
+/deep/ .vue-treeselect--single .vue-treeselect__option {
+  background: transparent;
+  color: #ffffff;
+}
+
+/deep/ .vue-treeselect--single .vue-treeselect__option:hover {
+  background: rgba(153, 174, 253, 0.19);
+}
