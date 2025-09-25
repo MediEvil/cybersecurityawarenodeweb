@@ -29,3 +29,7 @@ export function isPhone (s) {
 export function isURL (s) {
   return /^http[s]?:\/\/.*/.test(s)
 }
+
+export function isNumber (obj) {
+  return !isNaN(parseInt(obj))
+}

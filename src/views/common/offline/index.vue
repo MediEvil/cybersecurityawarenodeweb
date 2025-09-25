@@ -597,7 +597,7 @@
 
       this.initTime()
       //获取机构
-      this.getOrgList()
+      // this.getOrgList()
       //第一页
       this.firstPageBar()
       //第二页
